@@ -1,0 +1,21 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "queues": {
+      "$day": {
+        "counter": {
+          ".read": "auth != null",
+          ".write": "auth != null && newData.isNumber() && newData.val() === (data.exists() ? data.val() + 1 : 1)"
+        },
+        "entries": {
+          ".read": "auth != null",
+          "$token": {
+            ".write": "auth != null && ((!data.exists() && newData.child('uid').val() === auth.uid && newData.child('status').val() === 'waiting') || auth.uid === 'OR9JUmEbvhRwLxUWQkF91xpgYq32')",
+            ".validate": "newData.hasChildren(['uid','pax','status','createdAt']) && newData.child('pax').isNumber() && newData.child('pax').val() >= 1 && newData.child('pax').val() <= 30 && (newData.child('status').val() === 'waiting' || newData.child('status').val() === 'called' || newData.child('status').val() === 'skipped' || newData.child('status').val() === 'served')"
+          }
+        }
+      }
+    }
+  }
+}
