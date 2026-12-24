@@ -1,1 +1,8 @@
-PLACEHOLDER
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 482 213" role="img" aria-label="Haveli">
+<rect width="482" height="213" fill="#fff"/>
+<text x="240" y="116" text-anchor="middle" fill="#c90012" font-family="Georgia, 'Times New Roman', serif" font-size="104" font-weight="bold" letter-spacing="4">HAVELI</text>
+<circle cx="466" cy="15" r="13" fill="none" stroke="#000" stroke-width="3"/><text x="466" y="22" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="bold">R</text>
+<path d="M1 131H453M1 209H453" stroke="#111" stroke-width="4"/>
+<g fill="#c90012"><rect x="7" y="141" width="60" height="59"/><rect x="71" y="141" width="60" height="59"/><rect x="135" y="141" width="60" height="59"/><rect x="199" y="141" width="60" height="59"/><rect x="263" y="141" width="60" height="59"/><rect x="327" y="141" width="60" height="59"/><rect x="391" y="141" width="60" height="59"/></g>
+<g fill="none" stroke="#fff" stroke-width="4"><path d="M22 199v-30l15-14 15 14v30M86 199v-30l15-14 15 14v30M150 199v-30l15-14 15 14v30M214 199v-30l15-14 15 14v30M278 199v-30l15-14 15 14v30M342 199v-30l15-14 15 14v30M406 199v-30l15-14 15 14v30"/></g>
+</svg>
