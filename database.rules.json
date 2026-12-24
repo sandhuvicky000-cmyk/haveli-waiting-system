@@ -4,6 +4,13 @@
     ".write": false,
     "queues": {
       "$day": {
+        "settings": {
+          "waitingMinutes": {
+            ".read": "auth != null",
+            ".write": "auth != null && auth.uid === 'OR9JUmEbvhRwLxUWQkF91xpgYq32'",
+            ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 600"
+          }
+        },
         "counter": {
           ".read": "auth != null",
           ".write": "auth != null && ((newData.isNumber() && newData.val() === (data.exists() ? data.val() + 1 : 1)) || (auth.uid === 'OR9JUmEbvhRwLxUWQkF91xpgYq32' && (!newData.exists() || newData.isNumber())))"
